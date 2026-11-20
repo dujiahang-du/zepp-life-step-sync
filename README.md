@@ -118,6 +118,8 @@ Windows 也可在安装依赖后双击 `start.cmd`。打开 <http://127.0.0.1:50
 
 ## 来源与许可
 
+本项目由 [dujiahang-du](https://github.com/dujiahang-du) 基于上游项目改造并维护。署名和原创改动的版权声明见 [NOTICE](NOTICE)。
+
 基于 [CoderXiaopang/mimotion-web](https://github.com/CoderXiaopang/mimotion-web) 的 Flask 项目改造。Zepp 协议参考 [TonyJiangWJ/mimotion](https://github.com/TonyJiangWJ/mimotion)，核对版本 `7bbac81`。
 
 保留 Apache-2.0 [LICENSE](LICENSE)。2026-09-30 的改造范围：认证协议、调度、凭据保护、参数校验、统计、页面与交互、测试和运行配置。详见 [NOTICE](NOTICE)。请按平台规则使用自己的账号。
